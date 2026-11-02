@@ -1,7 +1,7 @@
 {
-  "mois_donnees": "2026-09",
-  "source": "https://www.justice.gouv.fr/sites/default/files/2026-10/statistique_etablissements_personnes_ecrouees_01092026.xlsx",
-  "date_traitement": "2026-10-03",
+  "mois_donnees": "2026-10",
+  "source": "https://www.justice.gouv.fr/sites/default/files/2026-11/statistique_etablissements_personnes_ecrouees_01102026.xlsx",
+  "date_traitement": "2026-11-03",
   "nb_etablissements_carte": 277,
   "nb_referentiel": 284,
   "nb_nouvelles": 279,

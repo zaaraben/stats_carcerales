@@ -25,8 +25,8 @@
                 "code_postal": 61200,
                 "latitude": 48.729018,
                 "longitude": -0.010275,
-                "ecroue_detenu": 631,
-                "densite_car": 0.989
+                "ecroue_detenu": 629,
+                "densite_car": 0.986
             }
         },
         {
@@ -53,8 +53,8 @@
                 "code_postal": 62450,
                 "latitude": 50.101831,
                 "longitude": 2.864649,
-                "ecroue_detenu": 563,
-                "densite_car": 0.951
+                "ecroue_detenu": 560,
+                "densite_car": 0.946
             }
         },
         {
@@ -81,8 +81,8 @@
                 "code_postal": 17210,
                 "latitude": 45.173324,
                 "longitude": -0.30583,
-                "ecroue_detenu": 191,
-                "densite_car": 0.985
+                "ecroue_detenu": 190,
+                "densite_car": 0.979
             }
         },
         {
@@ -109,8 +109,8 @@
                 "code_postal": 20270,
                 "latitude": 42.128797,
                 "longitude": 9.509584,
-                "ecroue_detenu": 151,
-                "densite_car": 0.778
+                "ecroue_detenu": 152,
+                "densite_car": 0.784
             }
         },
         {
@@ -137,8 +137,8 @@
                 "code_postal": 45000,
                 "latitude": 47.910474,
                 "longitude": 1.89452,
-                "ecroue_detenu": 572,
-                "densite_car": 0.99
+                "ecroue_detenu": 564,
+                "densite_car": 0.976
             }
         },
         {
@@ -165,8 +165,8 @@
                 "code_postal": 54200,
                 "latitude": 48.681138,
                 "longitude": 5.851121,
-                "ecroue_detenu": 261,
-                "densite_car": 0.974
+                "ecroue_detenu": 263,
+                "densite_car": 0.981
             }
         },
         {
@@ -193,8 +193,8 @@
                 "code_postal": 47300,
                 "latitude": 44.417327,
                 "longitude": 0.720177,
-                "ecroue_detenu": 284,
-                "densite_car": 0.983
+                "ecroue_detenu": 283,
+                "densite_car": 0.979
             }
         },
         {
@@ -221,8 +221,8 @@
                 "code_postal": 89440,
                 "latitude": 47.620052,
                 "longitude": 3.864934,
-                "ecroue_detenu": 584,
-                "densite_car": 0.97
+                "ecroue_detenu": 583,
+                "densite_car": 0.968
             }
         },
         {
@@ -249,8 +249,8 @@
                 "code_postal": 98860,
                 "latitude": -21.074421,
                 "longitude": 164.869372,
-                "ecroue_detenu": 115,
-                "densite_car": 0.958
+                "ecroue_detenu": 118,
+                "densite_car": 0.983
             }
         },
         {
@@ -277,8 +277,8 @@
                 "code_postal": 97420,
                 "latitude": -20.952553,
                 "longitude": 55.310734,
-                "ecroue_detenu": 504,
-                "densite_car": 0.996
+                "ecroue_detenu": 503,
+                "densite_car": 0.994
             }
         },
         {
@@ -305,8 +305,8 @@
                 "code_postal": 24150,
                 "latitude": 44.853868,
                 "longitude": 0.793269,
-                "ecroue_detenu": 369,
-                "densite_car": 1.005
+                "ecroue_detenu": 356,
+                "densite_car": 0.97
             }
         },
         {
@@ -333,8 +333,8 @@
                 "code_postal": 77000,
                 "latitude": 48.535488,
                 "longitude": 2.661947,
-                "ecroue_detenu": 294,
-                "densite_car": 0.977
+                "ecroue_detenu": 293,
+                "densite_car": 0.973
             }
         },
         {
@@ -361,8 +361,8 @@
                 "code_postal": 55600,
                 "latitude": 49.524055,
                 "longitude": 5.371531,
-                "ecroue_detenu": 328,
-                "densite_car": 0.979
+                "ecroue_detenu": 334,
+                "densite_car": 0.997
             }
         },
         {
@@ -389,8 +389,8 @@
                 "code_postal": 31600,
                 "latitude": 43.490694,
                 "longitude": 1.315372,
-                "ecroue_detenu": 603,
-                "densite_car": 0.973
+                "ecroue_detenu": 609,
+                "densite_car": 0.982
             }
         },
         {
@@ -417,8 +417,8 @@
                 "code_postal": 24190,
                 "latitude": 45.089861,
                 "longitude": 0.469087,
-                "ecroue_detenu": 393,
-                "densite_car": 0.99
+                "ecroue_detenu": 394,
+                "densite_car": 0.992
             }
         },
         {
@@ -445,8 +445,8 @@
                 "code_postal": 67970,
                 "latitude": 49.001267,
                 "longitude": 7.139286,
-                "ecroue_detenu": 264,
-                "densite_car": 0.985
+                "ecroue_detenu": 258,
+                "densite_car": 0.963
             }
         },
         {
@@ -501,8 +501,8 @@
                 "code_postal": 13300,
                 "latitude": 43.6377,
                 "longitude": 5.062036,
-                "ecroue_detenu": 637,
-                "densite_car": 0.98
+                "ecroue_detenu": 640,
+                "densite_car": 0.985
             }
         },
         {
@@ -557,8 +557,8 @@
                 "code_postal": 81370,
                 "latitude": 43.77618,
                 "longitude": 1.693254,
-                "ecroue_detenu": 95,
-                "densite_car": 0.96
+                "ecroue_detenu": 92,
+                "densite_car": 0.929
             }
         },
         {
@@ -585,8 +585,8 @@
                 "code_postal": 13150,
                 "latitude": 43.785736,
                 "longitude": 4.677078,
-                "ecroue_detenu": 639,
-                "densite_car": 0.983
+                "ecroue_detenu": 633,
+                "densite_car": 0.974
             }
         },
         {
@@ -613,8 +613,8 @@
                 "code_postal": 98726,
                 "latitude": -17.722,
                 "longitude": -149.399,
-                "ecroue_detenu": 409,
-                "densite_car": 0.998
+                "ecroue_detenu": 407,
+                "densite_car": 0.993
             }
         },
         {
@@ -669,8 +669,8 @@
                 "code_postal": 19140,
                 "latitude": 45.431151,
                 "longitude": 1.587151,
-                "ecroue_detenu": 568,
-                "densite_car": 0.978
+                "ecroue_detenu": 574,
+                "densite_car": 0.988
             }
         },
         {
@@ -697,8 +697,8 @@
                 "code_postal": 27100,
                 "latitude": 49.274029,
                 "longitude": 1.216684,
-                "ecroue_detenu": 809,
-                "densite_car": 0.974
+                "ecroue_detenu": 821,
+                "densite_car": 0.988
             }
         },
         {
@@ -753,8 +753,8 @@
                 "code_postal": 73220,
                 "latitude": 45.564307,
                 "longitude": 6.266051,
-                "ecroue_detenu": 202,
-                "densite_car": 1.01
+                "ecroue_detenu": 200,
+                "densite_car": 1.0
             }
         },
         {
@@ -781,8 +781,8 @@
                 "code_postal": 73220,
                 "latitude": 45.564307,
                 "longitude": 6.266051,
-                "ecroue_detenu": 362,
-                "densite_car": 1.653
+                "ecroue_detenu": 351,
+                "densite_car": 1.603
             }
         },
         {
@@ -809,8 +809,8 @@
                 "code_postal": 13290,
                 "latitude": 43.483902,
                 "longitude": 5.397307,
-                "ecroue_detenu": 21,
-                "densite_car": 0.42
+                "ecroue_detenu": 18,
+                "densite_car": 0.36
             }
         },
         {
@@ -837,8 +837,8 @@
                 "code_postal": 13290,
                 "latitude": 43.483902,
                 "longitude": 5.397307,
-                "ecroue_detenu": 32,
-                "densite_car": 1.032
+                "ecroue_detenu": 31,
+                "densite_car": 1.0
             }
         },
         {
@@ -865,8 +865,8 @@
                 "code_postal": 13290,
                 "latitude": 43.483902,
                 "longitude": 5.397307,
-                "ecroue_detenu": 1928,
-                "densite_car": 1.564
+                "ecroue_detenu": 1921,
+                "densite_car": 1.558
             }
         },
         {
@@ -893,8 +893,8 @@
                 "code_postal": 61250,
                 "latitude": 48.436296,
                 "longitude": 0.022828,
-                "ecroue_detenu": 72,
-                "densite_car": 1.059
+                "ecroue_detenu": 74,
+                "densite_car": 1.088
             }
         },
         {
@@ -921,8 +921,8 @@
                 "code_postal": 84130,
                 "latitude": 43.968403,
                 "longitude": 4.861486,
-                "ecroue_detenu": 39,
-                "densite_car": 0.765
+                "ecroue_detenu": 45,
+                "densite_car": 0.882
             }
         },
         {
@@ -949,8 +949,8 @@
                 "code_postal": 84130,
                 "latitude": 43.968403,
                 "longitude": 4.861486,
-                "ecroue_detenu": 171,
-                "densite_car": 0.95
+                "ecroue_detenu": 176,
+                "densite_car": 0.978
             }
         },
         {
@@ -977,8 +977,8 @@
                 "code_postal": 84130,
                 "latitude": 43.968403,
                 "longitude": 4.861486,
-                "ecroue_detenu": 756,
-                "densite_car": 1.919
+                "ecroue_detenu": 769,
+                "densite_car": 1.952
             }
         },
         {
@@ -1005,8 +1005,8 @@
                 "code_postal": 97122,
                 "latitude": 16.262483,
                 "longitude": -61.572519,
-                "ecroue_detenu": 290,
-                "densite_car": 1.213
+                "ecroue_detenu": 283,
+                "densite_car": 1.184
             }
         },
         {
@@ -1033,8 +1033,8 @@
                 "code_postal": 97122,
                 "latitude": 16.262483,
                 "longitude": -61.572519,
-                "ecroue_detenu": 468,
-                "densite_car": 2.137
+                "ecroue_detenu": 493,
+                "densite_car": 2.251
             }
         },
         {
@@ -1061,8 +1061,8 @@
                 "code_postal": 60000,
                 "latitude": 49.417894,
                 "longitude": 2.087546,
-                "ecroue_detenu": 26,
-                "densite_car": 0.867
+                "ecroue_detenu": 23,
+                "densite_car": 0.767
             }
         },
         {
@@ -1089,8 +1089,8 @@
                 "code_postal": 60000,
                 "latitude": 49.417894,
                 "longitude": 2.087546,
-                "ecroue_detenu": 832,
-                "densite_car": 1.42
+                "ecroue_detenu": 811,
+                "densite_car": 1.384
             }
         },
         {
@@ -1145,8 +1145,8 @@
                 "code_postal": 34500,
                 "latitude": 43.339642,
                 "longitude": 3.17985,
-                "ecroue_detenu": 808,
-                "densite_car": 2.077
+                "ecroue_detenu": 828,
+                "densite_car": 2.129
             }
         },
         {
@@ -1173,8 +1173,8 @@
                 "code_postal": 78390,
                 "latitude": 48.805643,
                 "longitude": 2.031526,
-                "ecroue_detenu": 42,
-                "densite_car": 0.689
+                "ecroue_detenu": 49,
+                "densite_car": 0.803
             }
         },
         {
@@ -1201,8 +1201,8 @@
                 "code_postal": 78390,
                 "latitude": 48.805643,
                 "longitude": 2.031526,
-                "ecroue_detenu": 980,
-                "densite_car": 2.085
+                "ecroue_detenu": 1009,
+                "densite_car": 2.147
             }
         },
         {
@@ -1229,8 +1229,8 @@
                 "code_postal": 33170,
                 "latitude": 44.780168,
                 "longitude": -0.594435,
-                "ecroue_detenu": 94,
-                "densite_car": 1.146
+                "ecroue_detenu": 89,
+                "densite_car": 1.085
             }
         },
         {
@@ -1257,8 +1257,8 @@
                 "code_postal": 33170,
                 "latitude": 44.780168,
                 "longitude": -0.594435,
-                "ecroue_detenu": 1187,
-                "densite_car": 2.026
+                "ecroue_detenu": 1217,
+                "densite_car": 2.077
             }
         },
         {
@@ -1285,8 +1285,8 @@
                 "code_postal": 20290,
                 "latitude": 42.577196,
                 "longitude": 9.465271,
-                "ecroue_detenu": 47,
-                "densite_car": 0.979
+                "ecroue_detenu": 48,
+                "densite_car": 1.0
             }
         },
         {
@@ -1313,8 +1313,8 @@
                 "code_postal": 20290,
                 "latitude": 42.577196,
                 "longitude": 9.465271,
-                "ecroue_detenu": 265,
-                "densite_car": 1.373
+                "ecroue_detenu": 260,
+                "densite_car": 1.347
             }
         },
         {
@@ -1341,8 +1341,8 @@
                 "code_postal": 1000,
                 "latitude": 46.196824,
                 "longitude": 5.246578,
-                "ecroue_detenu": 31,
-                "densite_car": 0.775
+                "ecroue_detenu": 26,
+                "densite_car": 0.65
             }
         },
         {
@@ -1369,8 +1369,8 @@
                 "code_postal": 1000,
                 "latitude": 46.196824,
                 "longitude": 5.246578,
-                "ecroue_detenu": 292,
-                "densite_car": 0.973
+                "ecroue_detenu": 297,
+                "densite_car": 0.99
             }
         },
         {
@@ -1397,8 +1397,8 @@
                 "code_postal": 1000,
                 "latitude": 46.196824,
                 "longitude": 5.246578,
-                "ecroue_detenu": 528,
-                "densite_car": 1.504
+                "ecroue_detenu": 541,
+                "densite_car": 1.541
             }
         },
         {
@@ -1425,8 +1425,8 @@
                 "code_postal": 14000,
                 "latitude": 49.186547,
                 "longitude": -0.401155,
-                "ecroue_detenu": 5,
-                "densite_car": 0.833
+                "ecroue_detenu": "NC",
+                "densite_car": "NC"
             }
         },
         {
@@ -1453,8 +1453,8 @@
                 "code_postal": 14000,
                 "latitude": 49.186547,
                 "longitude": -0.401155,
-                "ecroue_detenu": 409,
-                "densite_car": 0.962
+                "ecroue_detenu": 407,
+                "densite_car": 0.958
             }
         },
         {
@@ -1481,8 +1481,8 @@
                 "code_postal": 2400,
                 "latitude": 49.050049,
                 "longitude": 3.397652,
-                "ecroue_detenu": 57,
-                "densite_car": 0.76
+                "ecroue_detenu": 59,
+                "densite_car": 0.787
             }
         },
         {
@@ -1509,8 +1509,8 @@
                 "code_postal": 2400,
                 "latitude": 49.050049,
                 "longitude": 3.397652,
-                "ecroue_detenu": 6,
-                "densite_car": 0.5
+                "ecroue_detenu": 9,
+                "densite_car": 0.75
             }
         },
         {
@@ -1537,8 +1537,8 @@
                 "code_postal": 36000,
                 "latitude": 46.811168,
                 "longitude": 1.695483,
-                "ecroue_detenu": 255,
-                "densite_car": 0.988
+                "ecroue_detenu": 247,
+                "densite_car": 0.957
             }
         },
         {
@@ -1565,8 +1565,8 @@
                 "code_postal": 36000,
                 "latitude": 46.811168,
                 "longitude": 1.695483,
-                "ecroue_detenu": 184,
-                "densite_car": 1.752
+                "ecroue_detenu": 183,
+                "densite_car": 1.743
             }
         },
         {
@@ -1593,8 +1593,8 @@
                 "code_postal": 97224,
                 "latitude": 14.577612,
                 "longitude": -60.986349,
-                "ecroue_detenu": 373,
-                "densite_car": 1.016
+                "ecroue_detenu": 365,
+                "densite_car": 0.995
             }
         },
         {
@@ -1621,8 +1621,8 @@
                 "code_postal": 97224,
                 "latitude": 14.577612,
                 "longitude": -60.986349,
-                "ecroue_detenu": 715,
-                "densite_car": 1.927
+                "ecroue_detenu": 712,
+                "densite_car": 1.919
             }
         },
         {
@@ -1649,8 +1649,8 @@
                 "code_postal": 98702,
                 "latitude": -17.556881,
                 "longitude": -149.589865,
-                "ecroue_detenu": 28,
-                "densite_car": 1.4
+                "ecroue_detenu": 34,
+                "densite_car": 1.7
             }
         },
         {
@@ -1705,8 +1705,8 @@
                 "code_postal": 98702,
                 "latitude": -17.556881,
                 "longitude": -149.589865,
-                "ecroue_detenu": 323,
-                "densite_car": 2.41
+                "ecroue_detenu": 363,
+                "densite_car": 2.709
             }
         },
         {
@@ -1761,8 +1761,8 @@
                 "code_postal": 94260,
                 "latitude": 48.762969,
                 "longitude": 2.31895,
-                "ecroue_detenu": 31,
-                "densite_car": 0.564
+                "ecroue_detenu": 36,
+                "densite_car": 0.655
             }
         },
         {
@@ -1789,8 +1789,8 @@
                 "code_postal": 94260,
                 "latitude": 48.762969,
                 "longitude": 2.31895,
-                "ecroue_detenu": 2280,
-                "densite_car": 1.704
+                "ecroue_detenu": 2319,
+                "densite_car": 1.733
             }
         },
         {
@@ -1817,8 +1817,8 @@
                 "code_postal": 38760,
                 "latitude": 45.09524,
                 "longitude": 5.679273,
-                "ecroue_detenu": 33,
-                "densite_car": 0.971
+                "ecroue_detenu": 39,
+                "densite_car": 1.147
             }
         },
         {
@@ -1845,8 +1845,8 @@
                 "code_postal": 38760,
                 "latitude": 45.09524,
                 "longitude": 5.679273,
-                "ecroue_detenu": 422,
-                "densite_car": 1.884
+                "ecroue_detenu": 418,
+                "densite_car": 1.866
             }
         },
         {
@@ -1948,8 +1948,8 @@
                 "id": 74,
                 "etablissement": "CP LAON",
                 "quartier": "MA/QMA",
-                "capacite_norme": "189",
-                "capacite_oper": "189",
+                "capacite_norme": "187",
+                "capacite_oper": "187",
                 "lc_disp": "DISP LILLE",
                 "cd_etablissement": 912147,
                 "adresse_etab": "Chemin des Epinettes",
@@ -1957,8 +1957,8 @@
                 "code_postal": 2000,
                 "latitude": 49.578962,
                 "longitude": 3.634673,
-                "ecroue_detenu": 376,
-                "densite_car": 1.989
+                "ecroue_detenu": 369,
+                "densite_car": 1.973
             }
         },
         {
@@ -1985,8 +1985,8 @@
                 "code_postal": 76430,
                 "latitude": 49.52231,
                 "longitude": 0.329522,
-                "ecroue_detenu": 391,
-                "densite_car": 1.0
+                "ecroue_detenu": 389,
+                "densite_car": 0.995
             }
         },
         {
@@ -2013,8 +2013,8 @@
                 "code_postal": 76430,
                 "latitude": 49.52231,
                 "longitude": 0.329522,
-                "ecroue_detenu": 397,
-                "densite_car": 1.337
+                "ecroue_detenu": 401,
+                "densite_car": 1.35
             }
         },
         {
@@ -2041,8 +2041,8 @@
                 "code_postal": 60140,
                 "latitude": 49.333393,
                 "longitude": 2.474691,
-                "ecroue_detenu": 8,
-                "densite_car": 0.421
+                "ecroue_detenu": 12,
+                "densite_car": 0.632
             }
         },
         {
@@ -2069,8 +2069,8 @@
                 "code_postal": 60140,
                 "latitude": 49.333393,
                 "longitude": 2.474691,
-                "ecroue_detenu": 572,
-                "densite_car": 0.965
+                "ecroue_detenu": 581,
+                "densite_car": 0.98
             }
         },
         {
@@ -2097,8 +2097,8 @@
                 "code_postal": 59112,
                 "latitude": 50.524678,
                 "longitude": 2.920542,
-                "ecroue_detenu": 230,
-                "densite_car": 1.1
+                "ecroue_detenu": 224,
+                "densite_car": 1.072
             }
         },
         {
@@ -2125,8 +2125,8 @@
                 "code_postal": 59112,
                 "latitude": 50.524678,
                 "longitude": 2.920542,
-                "ecroue_detenu": 755,
-                "densite_car": 1.76
+                "ecroue_detenu": 766,
+                "densite_car": 1.786
             }
         },
         {
@@ -2153,8 +2153,8 @@
                 "code_postal": 59000,
                 "latitude": 50.63291,
                 "longitude": 2.988126,
-                "ecroue_detenu": 29,
-                "densite_car": 0.829
+                "ecroue_detenu": 27,
+                "densite_car": 0.771
             }
         },
         {
@@ -2181,8 +2181,8 @@
                 "code_postal": 59000,
                 "latitude": 50.63291,
                 "longitude": 2.988126,
-                "ecroue_detenu": 1025,
-                "densite_car": 1.764
+                "ecroue_detenu": 1008,
+                "densite_car": 1.735
             }
         },
         {
@@ -2237,8 +2237,8 @@
                 "code_postal": 62219,
                 "latitude": 50.73051,
                 "longitude": 2.235516,
-                "ecroue_detenu": 37,
-                "densite_car": 0.74
+                "ecroue_detenu": 31,
+                "densite_car": 0.62
             }
         },
         {
@@ -2265,8 +2265,8 @@
                 "code_postal": 62219,
                 "latitude": 50.73051,
                 "longitude": 2.235516,
-                "ecroue_detenu": 77,
-                "densite_car": 0.856
+                "ecroue_detenu": 85,
+                "densite_car": 0.944
             }
         },
         {
@@ -2293,8 +2293,8 @@
                 "code_postal": 62219,
                 "latitude": 50.73051,
                 "longitude": 2.235516,
-                "ecroue_detenu": 387,
-                "densite_car": 0.97
+                "ecroue_detenu": 393,
+                "densite_car": 0.985
             }
         },
         {
@@ -2321,8 +2321,8 @@
                 "code_postal": 62219,
                 "latitude": 50.73051,
                 "longitude": 2.235516,
-                "ecroue_detenu": 342,
-                "densite_car": 1.772
+                "ecroue_detenu": 345,
+                "densite_car": 1.788
             }
         },
         {
@@ -2377,8 +2377,8 @@
                 "code_postal": 56270,
                 "latitude": 47.72929,
                 "longitude": -3.416266,
-                "ecroue_detenu": 345,
-                "densite_car": 1.845
+                "ecroue_detenu": 343,
+                "densite_car": 1.834
             }
         },
         {
@@ -2405,8 +2405,8 @@
                 "code_postal": 97600,
                 "latitude": -12.773588,
                 "longitude": 45.220908,
-                "ecroue_detenu": 328,
-                "densite_car": 2.0
+                "ecroue_detenu": 339,
+                "densite_car": 2.067
             }
         },
         {
@@ -2433,8 +2433,8 @@
                 "code_postal": 97600,
                 "latitude": -12.773588,
                 "longitude": 45.220908,
-                "ecroue_detenu": 312,
-                "densite_car": 2.737
+                "ecroue_detenu": 324,
+                "densite_car": 2.842
             }
         },
         {
@@ -2461,8 +2461,8 @@
                 "code_postal": 13009,
                 "latitude": 43.235335,
                 "longitude": 5.410712,
-                "ecroue_detenu": 120,
-                "densite_car": 0.876
+                "ecroue_detenu": 119,
+                "densite_car": 0.869
             }
         },
         {
@@ -2489,8 +2489,8 @@
                 "code_postal": 13009,
                 "latitude": 43.235335,
                 "longitude": 5.410712,
-                "ecroue_detenu": 54,
-                "densite_car": 0.9
+                "ecroue_detenu": 55,
+                "densite_car": 0.917
             }
         },
         {
@@ -2517,8 +2517,8 @@
                 "code_postal": 13009,
                 "latitude": 43.235335,
                 "longitude": 5.410712,
-                "ecroue_detenu": 1856,
-                "densite_car": 1.481
+                "ecroue_detenu": 1955,
+                "densite_car": 1.56
             }
         },
         {
@@ -2545,8 +2545,8 @@
                 "code_postal": 59600,
                 "latitude": 50.285491,
                 "longitude": 3.99663,
-                "ecroue_detenu": 196,
-                "densite_car": 0.99
+                "ecroue_detenu": 195,
+                "densite_car": 0.985
             }
         },
         {
@@ -2573,8 +2573,8 @@
                 "code_postal": 59600,
                 "latitude": 50.285491,
                 "longitude": 3.99663,
-                "ecroue_detenu": 336,
-                "densite_car": 1.68
+                "ecroue_detenu": 331,
+                "densite_car": 1.655
             }
         },
         {
@@ -2601,8 +2601,8 @@
                 "code_postal": 77124,
                 "latitude": 48.958017,
                 "longitude": 2.864135,
-                "ecroue_detenu": 180,
-                "densite_car": 0.942
+                "ecroue_detenu": 182,
+                "densite_car": 0.953
             }
         },
         {
@@ -2629,8 +2629,8 @@
                 "code_postal": 77124,
                 "latitude": 48.958017,
                 "longitude": 2.864135,
-                "ecroue_detenu": 795,
-                "densite_car": 2.07
+                "ecroue_detenu": 790,
+                "densite_car": 2.057
             }
         },
         {
@@ -2657,8 +2657,8 @@
                 "code_postal": 77124,
                 "latitude": 48.958017,
                 "longitude": 2.864135,
-                "ecroue_detenu": 189,
-                "densite_car": 1.05
+                "ecroue_detenu": 198,
+                "densite_car": 1.1
             }
         },
         {
@@ -2685,8 +2685,8 @@
                 "code_postal": 57070,
                 "latitude": 49.100115,
                 "longitude": 6.209556,
-                "ecroue_detenu": 62,
-                "densite_car": 1.319
+                "ecroue_detenu": 59,
+                "densite_car": 1.255
             }
         },
         {
@@ -2713,8 +2713,8 @@
                 "code_postal": 57070,
                 "latitude": 49.100115,
                 "longitude": 6.209556,
-                "ecroue_detenu": 616,
-                "densite_car": 1.529
+                "ecroue_detenu": 625,
+                "densite_car": 1.551
             }
         },
         {
@@ -2741,8 +2741,8 @@
                 "code_postal": 40000,
                 "latitude": 43.89709,
                 "longitude": -0.461212,
-                "ecroue_detenu": 6,
-                "densite_car": 0.429
+                "ecroue_detenu": 7,
+                "densite_car": 0.5
             }
         },
         {
@@ -2769,8 +2769,8 @@
                 "code_postal": 40000,
                 "latitude": 43.89709,
                 "longitude": -0.461212,
-                "ecroue_detenu": 345,
-                "densite_car": 0.975
+                "ecroue_detenu": 349,
+                "densite_car": 0.986
             }
         },
         {
@@ -2797,8 +2797,8 @@
                 "code_postal": 40000,
                 "latitude": 43.89709,
                 "longitude": -0.461212,
-                "ecroue_detenu": 578,
-                "densite_car": 1.575
+                "ecroue_detenu": 589,
+                "densite_car": 1.605
             }
         },
         {
@@ -2825,8 +2825,8 @@
                 "code_postal": 3400,
                 "latitude": 46.563483,
                 "longitude": 3.359841,
-                "ecroue_detenu": 116,
-                "densite_car": 0.951
+                "ecroue_detenu": 118,
+                "densite_car": 0.967
             }
         },
         {
@@ -2853,8 +2853,8 @@
                 "code_postal": 3400,
                 "latitude": 46.563483,
                 "longitude": 3.359841,
-                "ecroue_detenu": 266,
-                "densite_car": 1.822
+                "ecroue_detenu": 274,
+                "densite_car": 1.877
             }
         },
         {
@@ -2881,8 +2881,8 @@
                 "code_postal": 68460,
                 "latitude": 47.756828,
                 "longitude": 7.262474,
-                "ecroue_detenu": 31,
-                "densite_car": 0.608
+                "ecroue_detenu": 32,
+                "densite_car": 0.627
             }
         },
         {
@@ -2965,8 +2965,8 @@
                 "code_postal": 92000,
                 "latitude": 48.905421,
                 "longitude": 2.206781,
-                "ecroue_detenu": 123,
-                "densite_car": 1.337
+                "ecroue_detenu": 117,
+                "densite_car": 1.272
             }
         },
         {
@@ -2993,8 +2993,8 @@
                 "code_postal": 92000,
                 "latitude": 48.905421,
                 "longitude": 2.206781,
-                "ecroue_detenu": 1180,
-                "densite_car": 1.977
+                "ecroue_detenu": 1214,
+                "densite_car": 2.034
             }
         },
         {
@@ -3021,8 +3021,8 @@
                 "code_postal": 44300,
                 "latitude": 47.264111,
                 "longitude": -1.570606,
-                "ecroue_detenu": 56,
-                "densite_car": 0.933
+                "ecroue_detenu": 53,
+                "densite_car": 0.883
             }
         },
         {
@@ -3049,8 +3049,8 @@
                 "code_postal": 44300,
                 "latitude": 47.264111,
                 "longitude": -1.570606,
-                "ecroue_detenu": 505,
-                "densite_car": 0.99
+                "ecroue_detenu": 506,
+                "densite_car": 0.992
             }
         },
         {
@@ -3077,8 +3077,8 @@
                 "code_postal": 44300,
                 "latitude": 47.264111,
                 "longitude": -1.570606,
-                "ecroue_detenu": 976,
-                "densite_car": 1.921
+                "ecroue_detenu": 993,
+                "densite_car": 1.955
             }
         },
         {
@@ -3105,8 +3105,8 @@
                 "code_postal": 98800,
                 "latitude": -22.271069,
                 "longitude": 166.425837,
-                "ecroue_detenu": 258,
-                "densite_car": 1.33
+                "ecroue_detenu": 253,
+                "densite_car": 1.304
             }
         },
         {
@@ -3133,8 +3133,8 @@
                 "code_postal": 98800,
                 "latitude": -22.271069,
                 "longitude": 166.425837,
-                "ecroue_detenu": 324,
-                "densite_car": 1.653
+                "ecroue_detenu": 308,
+                "densite_car": 1.571
             }
         },
         {
@@ -3161,8 +3161,8 @@
                 "code_postal": 45770,
                 "latitude": 47.959554,
                 "longitude": 1.874293,
-                "ecroue_detenu": 44,
-                "densite_car": 0.733
+                "ecroue_detenu": 41,
+                "densite_car": 0.683
             }
         },
         {
@@ -3189,8 +3189,8 @@
                 "code_postal": 45770,
                 "latitude": 47.959554,
                 "longitude": 1.874293,
-                "ecroue_detenu": 199,
-                "densite_car": 0.917
+                "ecroue_detenu": 202,
+                "densite_car": 0.931
             }
         },
         {
@@ -3217,8 +3217,8 @@
                 "code_postal": 45770,
                 "latitude": 47.959554,
                 "longitude": 1.874293,
-                "ecroue_detenu": 865,
-                "densite_car": 1.608
+                "ecroue_detenu": 898,
+                "densite_car": 1.669
             }
         },
         {
@@ -3245,8 +3245,8 @@
                 "code_postal": 75014,
                 "latitude": 48.833882,
                 "longitude": 2.341294,
-                "ecroue_detenu": 133,
-                "densite_car": 1.33
+                "ecroue_detenu": 144,
+                "densite_car": 1.44
             }
         },
         {
@@ -3273,8 +3273,8 @@
                 "code_postal": 75014,
                 "latitude": 48.833882,
                 "longitude": 2.341294,
-                "ecroue_detenu": 1311,
-                "densite_car": 1.995
+                "ecroue_detenu": 1327,
+                "densite_car": 2.02
             }
         },
         {
@@ -3301,8 +3301,8 @@
                 "code_postal": 66000,
                 "latitude": 42.68018,
                 "longitude": 2.868737,
-                "ecroue_detenu": 316,
-                "densite_car": 0.949
+                "ecroue_detenu": 315,
+                "densite_car": 0.946
             }
         },
         {
@@ -3329,8 +3329,8 @@
                 "code_postal": 66000,
                 "latitude": 42.68018,
                 "longitude": 2.868737,
-                "ecroue_detenu": 432,
-                "densite_car": 2.204
+                "ecroue_detenu": 433,
+                "densite_car": 2.209
             }
         },
         {
@@ -3357,8 +3357,8 @@
                 "code_postal": 86370,
                 "latitude": 46.382893,
                 "longitude": 0.230653,
-                "ecroue_detenu": 30,
-                "densite_car": 1.0
+                "ecroue_detenu": 29,
+                "densite_car": 0.967
             }
         },
         {
@@ -3385,8 +3385,8 @@
                 "code_postal": 86370,
                 "latitude": 46.382893,
                 "longitude": 0.230653,
-                "ecroue_detenu": 265,
-                "densite_car": 0.978
+                "ecroue_detenu": 264,
+                "densite_car": 0.974
             }
         },
         {
@@ -3413,8 +3413,8 @@
                 "code_postal": 86370,
                 "latitude": 46.382893,
                 "longitude": 0.230653,
-                "ecroue_detenu": 597,
-                "densite_car": 1.957
+                "ecroue_detenu": 611,
+                "densite_car": 2.003
             }
         },
         {
@@ -3441,8 +3441,8 @@
                 "code_postal": 97354,
                 "latitude": 4.878222,
                 "longitude": -52.296073,
-                "ecroue_detenu": 469,
-                "densite_car": 1.367
+                "ecroue_detenu": 474,
+                "densite_car": 1.382
             }
         },
         {
@@ -3469,8 +3469,8 @@
                 "code_postal": 97354,
                 "latitude": 4.878222,
                 "longitude": -52.296073,
-                "ecroue_detenu": 555,
-                "densite_car": 2.033
+                "ecroue_detenu": 576,
+                "densite_car": 2.11
             }
         },
         {
@@ -3497,8 +3497,8 @@
                 "code_postal": 35000,
                 "latitude": 48.101865,
                 "longitude": -1.674662,
-                "ecroue_detenu": 56,
-                "densite_car": 1.6
+                "ecroue_detenu": 64,
+                "densite_car": 1.829
             }
         },
         {
@@ -3525,8 +3525,8 @@
                 "code_postal": 35000,
                 "latitude": 48.101865,
                 "longitude": -1.674662,
-                "ecroue_detenu": 172,
-                "densite_car": 0.989
+                "ecroue_detenu": 173,
+                "densite_car": 0.994
             }
         },
         {
@@ -3553,8 +3553,8 @@
                 "code_postal": 35132,
                 "latitude": 48.107416,
                 "longitude": -1.739228,
-                "ecroue_detenu": 17,
-                "densite_car": 0.654
+                "ecroue_detenu": 15,
+                "densite_car": 0.577
             }
         },
         {
@@ -3581,8 +3581,8 @@
                 "code_postal": 35132,
                 "latitude": 48.107416,
                 "longitude": -1.739228,
-                "ecroue_detenu": 201,
-                "densite_car": 0.962
+                "ecroue_detenu": 202,
+                "densite_car": 0.967
             }
         },
         {
@@ -3609,8 +3609,8 @@
                 "code_postal": 35132,
                 "latitude": 48.107416,
                 "longitude": -1.739228,
-                "ecroue_detenu": 839,
-                "densite_car": 1.759
+                "ecroue_detenu": 834,
+                "densite_car": 1.748
             }
         },
         {
@@ -3637,8 +3637,8 @@
                 "code_postal": 63200,
                 "latitude": 45.893887,
                 "longitude": 3.127211,
-                "ecroue_detenu": 13,
-                "densite_car": 0.65
+                "ecroue_detenu": 17,
+                "densite_car": 0.85
             }
         },
         {
@@ -3693,8 +3693,8 @@
                 "code_postal": 63200,
                 "latitude": 45.893887,
                 "longitude": 3.127211,
-                "ecroue_detenu": 651,
-                "densite_car": 1.695
+                "ecroue_detenu": 652,
+                "densite_car": 1.698
             }
         },
         {
@@ -3749,8 +3749,8 @@
                 "code_postal": 97490,
                 "latitude": -20.918211,
                 "longitude": 55.502739,
-                "ecroue_detenu": 961,
-                "densite_car": 1.722
+                "ecroue_detenu": 973,
+                "densite_car": 1.744
             }
         },
         {
@@ -3777,8 +3777,8 @@
                 "code_postal": 42350,
                 "latitude": 45.473132,
                 "longitude": 4.416496,
-                "ecroue_detenu": 33,
-                "densite_car": 0.825
+                "ecroue_detenu": 32,
+                "densite_car": 0.8
             }
         },
         {
@@ -3805,8 +3805,8 @@
                 "code_postal": 42350,
                 "latitude": 45.473132,
                 "longitude": 4.416496,
-                "ecroue_detenu": 502,
-                "densite_car": 1.749
+                "ecroue_detenu": 517,
+                "densite_car": 1.801
             }
         },
         {
@@ -3833,8 +3833,8 @@
                 "code_postal": 97500,
                 "latitude": 46.783607,
                 "longitude": -56.171188,
-                "ecroue_detenu": "NC",
-                "densite_car": "NC"
+                "ecroue_detenu": 0,
+                "densite_car": 0.0
             }
         },
         {
@@ -3917,8 +3917,8 @@
                 "code_postal": 38070,
                 "latitude": 45.660026,
                 "longitude": 5.126401,
-                "ecroue_detenu": 489,
-                "densite_car": 2.046
+                "ecroue_detenu": 492,
+                "densite_car": 2.059
             }
         },
         {
@@ -4001,8 +4001,8 @@
                 "code_postal": 77550,
                 "latitude": 48.597522,
                 "longitude": 2.595843,
-                "ecroue_detenu": 32,
-                "densite_car": 0.615
+                "ecroue_detenu": 20,
+                "densite_car": 0.385
             }
         },
         {
@@ -4029,8 +4029,8 @@
                 "code_postal": 77550,
                 "latitude": 48.597522,
                 "longitude": 2.595843,
-                "ecroue_detenu": 691,
-                "densite_car": 0.975
+                "ecroue_detenu": 675,
+                "densite_car": 0.952
             }
         },
         {
@@ -4085,8 +4085,8 @@
                 "code_postal": 83210,
                 "latitude": 43.158697,
                 "longitude": 6.064818,
-                "ecroue_detenu": 35,
-                "densite_car": 0.854
+                "ecroue_detenu": 36,
+                "densite_car": 0.878
             }
         },
         {
@@ -4113,8 +4113,8 @@
                 "code_postal": 83210,
                 "latitude": 43.158697,
                 "longitude": 6.064818,
-                "ecroue_detenu": 184,
-                "densite_car": 0.963
+                "ecroue_detenu": 180,
+                "densite_car": 0.942
             }
         },
         {
@@ -4141,8 +4141,8 @@
                 "code_postal": 83210,
                 "latitude": 43.158697,
                 "longitude": 6.064818,
-                "ecroue_detenu": 627,
-                "densite_car": 1.591
+                "ecroue_detenu": 657,
+                "densite_car": 1.668
             }
         },
         {
@@ -4169,8 +4169,8 @@
                 "code_postal": 31600,
                 "latitude": 43.490487,
                 "longitude": 1.319009,
-                "ecroue_detenu": 60,
-                "densite_car": 0.583
+                "ecroue_detenu": 74,
+                "densite_car": 0.718
             }
         },
         {
@@ -4197,8 +4197,8 @@
                 "code_postal": 31600,
                 "latitude": 43.490487,
                 "longitude": 1.319009,
-                "ecroue_detenu": 1284,
-                "densite_car": 2.214
+                "ecroue_detenu": 1301,
+                "densite_car": 2.243
             }
         },
         {
@@ -4281,8 +4281,8 @@
                 "code_postal": 26000,
                 "latitude": 44.921512,
                 "longitude": 4.8888490000000004,
-                "ecroue_detenu": 584,
-                "densite_car": 1.698
+                "ecroue_detenu": 609,
+                "densite_car": 1.77
             }
         },
         {
@@ -4337,8 +4337,8 @@
                 "code_postal": 71240,
                 "latitude": 46.709104,
                 "longitude": 4.871025,
-                "ecroue_detenu": 407,
-                "densite_car": 1.985
+                "ecroue_detenu": 415,
+                "densite_car": 2.024
             }
         },
         {
@@ -4365,7 +4365,7 @@
                 "code_postal": 62880,
                 "latitude": 50.45594,
                 "longitude": 2.820773,
-                "ecroue_detenu": 98,
+                "ecroue_detenu": 99,
                 "densite_car": null
             }
         },
@@ -4393,8 +4393,8 @@
                 "code_postal": 69400,
                 "latitude": 45.998561,
                 "longitude": 4.726168,
-                "ecroue_detenu": 24,
-                "densite_car": 0.615
+                "ecroue_detenu": 23,
+                "densite_car": 0.59
             }
         },
         {
@@ -4421,8 +4421,8 @@
                 "code_postal": 69400,
                 "latitude": 45.998561,
                 "longitude": 4.726168,
-                "ecroue_detenu": 890,
-                "densite_car": 1.486
+                "ecroue_detenu": 907,
+                "densite_car": 1.514
             }
         },
         {
@@ -4449,8 +4449,8 @@
                 "code_postal": 34750,
                 "latitude": 43.547483,
                 "longitude": 3.830312,
-                "ecroue_detenu": 17,
-                "densite_car": 0.708
+                "ecroue_detenu": 23,
+                "densite_car": 0.958
             }
         },
         {
@@ -4477,8 +4477,8 @@
                 "code_postal": 34750,
                 "latitude": 43.547483,
                 "longitude": 3.830312,
-                "ecroue_detenu": 1103,
-                "densite_car": 1.817
+                "ecroue_detenu": 1094,
+                "densite_car": 1.802
             }
         },
         {
@@ -4533,8 +4533,8 @@
                 "code_postal": 91100,
                 "latitude": 48.610708,
                 "longitude": 2.478886,
-                "ecroue_detenu": 104,
-                "densite_car": 1.3
+                "ecroue_detenu": 98,
+                "densite_car": 1.225
             }
         },
         {
@@ -4589,8 +4589,8 @@
                 "code_postal": 69007,
                 "latitude": 45.740825,
                 "longitude": 4.844965,
-                "ecroue_detenu": 110,
-                "densite_car": 0.948
+                "ecroue_detenu": 107,
+                "densite_car": 0.922
             }
         },
         {
@@ -4617,8 +4617,8 @@
                 "code_postal": 54320,
                 "latitude": 48.713397,
                 "longitude": 6.155262,
-                "ecroue_detenu": 26,
-                "densite_car": 0.5
+                "ecroue_detenu": 18,
+                "densite_car": 0.346
             }
         },
         {
@@ -4645,8 +4645,8 @@
                 "code_postal": 77000,
                 "latitude": 48.543078,
                 "longitude": 2.658274,
-                "ecroue_detenu": 43,
-                "densite_car": 0.977
+                "ecroue_detenu": 38,
+                "densite_car": 0.864
             }
         },
         {
@@ -4673,8 +4673,8 @@
                 "code_postal": 45200,
                 "latitude": 47.999205,
                 "longitude": 2.730864,
-                "ecroue_detenu": 8,
-                "densite_car": 0.4
+                "ecroue_detenu": 7,
+                "densite_car": 0.35
             }
         },
         {
@@ -4701,8 +4701,8 @@
                 "code_postal": 67460,
                 "latitude": 48.629029,
                 "longitude": 7.753892,
-                "ecroue_detenu": 28,
-                "densite_car": 0.528
+                "ecroue_detenu": 33,
+                "densite_car": 0.623
             }
         },
         {
@@ -4729,8 +4729,8 @@
                 "code_postal": 54150,
                 "latitude": 49.251672,
                 "longitude": 5.939155,
-                "ecroue_detenu": 14,
-                "densite_car": 0.56
+                "ecroue_detenu": 12,
+                "densite_car": 0.48
             }
         },
         {
@@ -4757,8 +4757,8 @@
                 "code_postal": 81500,
                 "latitude": 43.707157,
                 "longitude": 1.804836,
-                "ecroue_detenu": 55,
-                "densite_car": 0.948
+                "ecroue_detenu": 53,
+                "densite_car": 0.914
             }
         },
         {
@@ -4785,8 +4785,8 @@
                 "code_postal": 13011,
                 "latitude": 43.289805,
                 "longitude": 5.482647,
-                "ecroue_detenu": 42,
-                "densite_car": 1.05
+                "ecroue_detenu": 40,
+                "densite_car": 1.0
             }
         },
         {
@@ -4813,8 +4813,8 @@
                 "code_postal": 44700,
                 "latitude": 47.266438,
                 "longitude": -1.592046,
-                "ecroue_detenu": 48,
-                "densite_car": 0.828
+                "ecroue_detenu": 51,
+                "densite_car": 0.879
             }
         },
         {
@@ -4841,8 +4841,8 @@
                 "code_postal": 78440,
                 "latitude": 48.988417,
                 "longitude": 1.76776,
-                "ecroue_detenu": 43,
-                "densite_car": 0.878
+                "ecroue_detenu": 49,
+                "densite_car": 1.0
             }
         },
         {
@@ -4869,8 +4869,8 @@
                 "code_postal": 59920,
                 "latitude": 50.399529,
                 "longitude": 3.658366,
-                "ecroue_detenu": 37,
-                "densite_car": 0.627
+                "ecroue_detenu": 35,
+                "densite_car": 0.593
             }
         },
         {
@@ -4897,8 +4897,8 @@
                 "code_postal": 69330,
                 "latitude": 45.761282,
                 "longitude": 4.987349,
-                "ecroue_detenu": 54,
-                "densite_car": 0.915
+                "ecroue_detenu": 51,
+                "densite_car": 0.864
             }
         },
         {
@@ -4925,8 +4925,8 @@
                 "code_postal": 47000,
                 "latitude": 44.1992,
                 "longitude": 0.617271,
-                "ecroue_detenu": 258,
-                "densite_car": 1.804
+                "ecroue_detenu": 261,
+                "densite_car": 1.825
             }
         },
         {
@@ -4953,8 +4953,8 @@
                 "code_postal": 20000,
                 "latitude": 41.925991,
                 "longitude": 8.736865,
-                "ecroue_detenu": 82,
-                "densite_car": 1.547
+                "ecroue_detenu": 69,
+                "densite_car": 1.302
             }
         },
         {
@@ -4981,8 +4981,8 @@
                 "code_postal": 81000,
                 "latitude": 43.917464,
                 "longitude": 2.124288,
-                "ecroue_detenu": 205,
-                "densite_car": 1.952
+                "ecroue_detenu": 207,
+                "densite_car": 1.971
             }
         },
         {
@@ -5037,8 +5037,8 @@
                 "code_postal": 49100,
                 "latitude": 47.474326,
                 "longitude": -0.541484,
-                "ecroue_detenu": 511,
-                "densite_car": 1.921
+                "ecroue_detenu": 509,
+                "densite_car": 1.914
             }
         },
         {
@@ -5065,8 +5065,8 @@
                 "code_postal": 16000,
                 "latitude": 45.650412,
                 "longitude": 0.166014,
-                "ecroue_detenu": 321,
-                "densite_car": 1.36
+                "ecroue_detenu": 331,
+                "densite_car": 1.403
             }
         },
         {
@@ -5093,8 +5093,8 @@
                 "code_postal": 62000,
                 "latitude": 50.293004,
                 "longitude": 2.760478,
-                "ecroue_detenu": 259,
-                "densite_car": 1.342
+                "ecroue_detenu": 266,
+                "densite_car": 1.378
             }
         },
         {
@@ -5121,8 +5121,8 @@
                 "code_postal": 15000,
                 "latitude": 44.928526,
                 "longitude": 2.442519,
-                "ecroue_detenu": 99,
-                "densite_car": 1.375
+                "ecroue_detenu": 98,
+                "densite_car": 1.361
             }
         },
         {
@@ -5149,8 +5149,8 @@
                 "code_postal": 89000,
                 "latitude": 47.80322,
                 "longitude": 3.566634,
-                "ecroue_detenu": 225,
-                "densite_car": 2.228
+                "ecroue_detenu": 232,
+                "densite_car": 2.297
             }
         },
         {
@@ -5177,8 +5177,8 @@
                 "code_postal": 55000,
                 "latitude": 48.768561,
                 "longitude": 5.159496,
-                "ecroue_detenu": 103,
-                "densite_car": 1.288
+                "ecroue_detenu": 100,
+                "densite_car": 1.25
             }
         },
         {
@@ -5205,8 +5205,8 @@
                 "code_postal": 97100,
                 "latitude": 15.992685,
                 "longitude": -61.72761,
-                "ecroue_detenu": 260,
-                "densite_car": 1.857
+                "ecroue_detenu": 283,
+                "densite_car": 2.021
             }
         },
         {
@@ -5233,8 +5233,8 @@
                 "code_postal": 64100,
                 "latitude": 43.491757,
                 "longitude": -1.4633,
-                "ecroue_detenu": 167,
-                "densite_car": 2.227
+                "ecroue_detenu": 171,
+                "densite_car": 2.28
             }
         },
         {
@@ -5317,8 +5317,8 @@
                 "code_postal": 62400,
                 "latitude": 50.53649,
                 "longitude": 2.636907,
-                "ecroue_detenu": 390,
-                "densite_car": 2.203
+                "ecroue_detenu": 404,
+                "densite_car": 2.282
             }
         },
         {
@@ -5345,8 +5345,8 @@
                 "code_postal": 41000,
                 "latitude": 47.597369,
                 "longitude": 1.338519,
-                "ecroue_detenu": 202,
-                "densite_car": 1.772
+                "ecroue_detenu": 214,
+                "densite_car": 1.877
             }
         },
         {
@@ -5373,8 +5373,8 @@
                 "code_postal": 74130,
                 "latitude": 46.077032,
                 "longitude": 6.408097,
-                "ecroue_detenu": 315,
-                "densite_car": 1.684
+                "ecroue_detenu": 336,
+                "densite_car": 1.797
             }
         },
         {
@@ -5429,8 +5429,8 @@
                 "code_postal": 29200,
                 "latitude": 48.420633,
                 "longitude": -4.477026,
-                "ecroue_detenu": 476,
-                "densite_car": 1.874
+                "ecroue_detenu": 481,
+                "densite_car": 1.894
             }
         },
         {
@@ -5457,8 +5457,8 @@
                 "code_postal": 11000,
                 "latitude": 43.210794,
                 "longitude": 2.3626,
-                "ecroue_detenu": 157,
-                "densite_car": 2.453
+                "ecroue_detenu": 166,
+                "densite_car": 2.594
             }
         },
         {
@@ -5485,8 +5485,8 @@
                 "code_postal": 51000,
                 "latitude": 48.962328,
                 "longitude": 4.367514,
-                "ecroue_detenu": 351,
-                "densite_car": 1.14
+                "ecroue_detenu": 342,
+                "densite_car": 1.11
             }
         },
         {
@@ -5513,8 +5513,8 @@
                 "code_postal": 73000,
                 "latitude": 45.574937,
                 "longitude": 5.905952,
-                "ecroue_detenu": 170,
-                "densite_car": 1.889
+                "ecroue_detenu": 163,
+                "densite_car": 1.811
             }
         },
         {
@@ -5541,8 +5541,8 @@
                 "code_postal": 8000,
                 "latitude": 49.772096,
                 "longitude": 4.722496,
-                "ecroue_detenu": 57,
-                "densite_car": 1.036
+                "ecroue_detenu": 58,
+                "densite_car": 1.055
             }
         },
         {
@@ -5569,8 +5569,8 @@
                 "code_postal": 52000,
                 "latitude": 48.106625,
                 "longitude": 5.132359,
-                "ecroue_detenu": 105,
-                "densite_car": 1.346
+                "ecroue_detenu": 106,
+                "densite_car": 1.359
             }
         },
         {
@@ -5597,8 +5597,8 @@
                 "code_postal": 50100,
                 "latitude": 49.63719,
                 "longitude": -1.623758,
-                "ecroue_detenu": 59,
-                "densite_car": 1.283
+                "ecroue_detenu": 53,
+                "densite_car": 1.152
             }
         },
         {
@@ -5625,8 +5625,8 @@
                 "code_postal": 50200,
                 "latitude": 49.050814,
                 "longitude": -1.441731,
-                "ecroue_detenu": 75,
-                "densite_car": 1.562
+                "ecroue_detenu": 70,
+                "densite_car": 1.458
             }
         },
         {
@@ -5653,8 +5653,8 @@
                 "code_postal": 4000,
                 "latitude": 44.092318,
                 "longitude": 6.235722,
-                "ecroue_detenu": 46,
-                "densite_car": 1.314
+                "ecroue_detenu": 54,
+                "densite_car": 1.543
             }
         },
         {
@@ -5681,8 +5681,8 @@
                 "code_postal": 21000,
                 "latitude": 47.312594,
                 "longitude": 5.050265,
-                "ecroue_detenu": 350,
-                "densite_car": 1.892
+                "ecroue_detenu": 361,
+                "densite_car": 1.951
             }
         },
         {
@@ -5709,8 +5709,8 @@
                 "code_postal": 59500,
                 "latitude": 50.376562,
                 "longitude": 3.059927,
-                "ecroue_detenu": 518,
-                "densite_car": 1.94
+                "ecroue_detenu": 543,
+                "densite_car": 2.034
             }
         },
         {
@@ -5737,8 +5737,8 @@
                 "code_postal": 83300,
                 "latitude": 43.517104,
                 "longitude": 6.429946,
-                "ecroue_detenu": 769,
-                "densite_car": 1.526
+                "ecroue_detenu": 759,
+                "densite_car": 1.506
             }
         },
         {
@@ -5765,8 +5765,8 @@
                 "code_postal": 59140,
                 "latitude": 51.039868,
                 "longitude": 2.380742,
-                "ecroue_detenu": 124,
-                "densite_car": 1.181
+                "ecroue_detenu": 135,
+                "densite_car": 1.286
             }
         },
         {
@@ -5793,8 +5793,8 @@
                 "code_postal": 88000,
                 "latitude": 48.186786,
                 "longitude": 6.466987,
-                "ecroue_detenu": 325,
-                "densite_car": 1.069
+                "ecroue_detenu": 327,
+                "densite_car": 1.076
             }
         },
         {
@@ -5849,8 +5849,8 @@
                 "code_postal": 91700,
                 "latitude": 48.640436,
                 "longitude": 2.373158,
-                "ecroue_detenu": 5064,
-                "densite_car": 1.793
+                "ecroue_detenu": 5151,
+                "densite_car": 1.824
             }
         },
         {
@@ -5877,8 +5877,8 @@
                 "code_postal": 9000,
                 "latitude": 42.959998,
                 "longitude": 1.609733,
-                "ecroue_detenu": 144,
-                "densite_car": 2.215
+                "ecroue_detenu": 135,
+                "densite_car": 2.077
             }
         },
         {
@@ -5905,8 +5905,8 @@
                 "code_postal": 85200,
                 "latitude": 46.467862,
                 "longitude": -0.812894,
-                "ecroue_detenu": 95,
-                "densite_car": 2.436
+                "ecroue_detenu": 92,
+                "densite_car": 2.359
             }
         },
         {
@@ -5933,8 +5933,8 @@
                 "code_postal": 5000,
                 "latitude": 44.559856,
                 "longitude": 6.077592,
-                "ecroue_detenu": 47,
-                "densite_car": 1.237
+                "ecroue_detenu": 45,
+                "densite_car": 1.184
             }
         },
         {
@@ -5961,8 +5961,8 @@
                 "code_postal": 6130,
                 "latitude": 43.674617,
                 "longitude": 6.90668,
-                "ecroue_detenu": 805,
-                "densite_car": 1.402
+                "ecroue_detenu": 808,
+                "densite_car": 1.408
             }
         },
         {
@@ -5989,8 +5989,8 @@
                 "code_postal": 23000,
                 "latitude": 46.170166,
                 "longitude": 1.872077,
-                "ecroue_detenu": 51,
-                "densite_car": 1.594
+                "ecroue_detenu": 48,
+                "densite_car": 1.5
             }
         },
         {
@@ -6017,8 +6017,8 @@
                 "code_postal": 85000,
                 "latitude": 46.675471,
                 "longitude": -1.426004,
-                "ecroue_detenu": 46,
-                "densite_car": 2.706
+                "ecroue_detenu": "NC",
+                "densite_car": "NC"
             }
         },
         {
@@ -6045,8 +6045,8 @@
                 "code_postal": 53000,
                 "latitude": 48.066178,
                 "longitude": -0.783254,
-                "ecroue_detenu": 117,
-                "densite_car": 2.089
+                "ecroue_detenu": 119,
+                "densite_car": 2.125
             }
         },
         {
@@ -6073,8 +6073,8 @@
                 "code_postal": 72190,
                 "latitude": 48.043002,
                 "longitude": 0.2197,
-                "ecroue_detenu": 679,
-                "densite_car": 1.702
+                "ecroue_detenu": 689,
+                "densite_car": 1.727
             }
         },
         {
@@ -6101,8 +6101,8 @@
                 "code_postal": 43000,
                 "latitude": 45.043812,
                 "longitude": 3.896001,
-                "ecroue_detenu": 92,
-                "densite_car": 2.556
+                "ecroue_detenu": 90,
+                "densite_car": 2.5
             }
         },
         {
@@ -6129,8 +6129,8 @@
                 "code_postal": 87000,
                 "latitude": 45.831609,
                 "longitude": 1.25168,
-                "ecroue_detenu": 180,
-                "densite_car": 2.169
+                "ecroue_detenu": 188,
+                "densite_car": 2.265
             }
         },
         {
@@ -6157,8 +6157,8 @@
                 "code_postal": 39000,
                 "latitude": 46.673492,
                 "longitude": 5.557208,
-                "ecroue_detenu": 81,
-                "densite_car": 2.077
+                "ecroue_detenu": 69,
+                "densite_car": 1.769
             }
         },
         {
@@ -6185,8 +6185,8 @@
                 "code_postal": 69960,
                 "latitude": 45.677196,
                 "longitude": 4.932738,
-                "ecroue_detenu": 1350,
-                "densite_car": 1.991
+                "ecroue_detenu": 1394,
+                "densite_car": 2.056
             }
         },
         {
@@ -6213,8 +6213,8 @@
                 "code_postal": 48000,
                 "latitude": 44.516401,
                 "longitude": 3.492834,
-                "ecroue_detenu": 74,
-                "densite_car": 1.51
+                "ecroue_detenu": 78,
+                "densite_car": 1.592
             }
         },
         {
@@ -6269,8 +6269,8 @@
                 "code_postal": 25200,
                 "latitude": 47.513971,
                 "longitude": 6.796732,
-                "ecroue_detenu": 59,
-                "densite_car": 1.439
+                "ecroue_detenu": 67,
+                "densite_car": 1.634
             }
         },
         {
@@ -6297,8 +6297,8 @@
                 "code_postal": 3100,
                 "latitude": 46.340314,
                 "longitude": 2.604213,
-                "ecroue_detenu": 40,
-                "densite_car": 1.818
+                "ecroue_detenu": 38,
+                "densite_car": 1.727
             }
         },
         {
@@ -6325,8 +6325,8 @@
                 "code_postal": 54320,
                 "latitude": 48.70697,
                 "longitude": 6.154589,
-                "ecroue_detenu": 895,
-                "densite_car": 1.35
+                "ecroue_detenu": 877,
+                "densite_car": 1.323
             }
         },
         {
@@ -6353,8 +6353,8 @@
                 "code_postal": 58000,
                 "latitude": 46.992449,
                 "longitude": 3.156381,
-                "ecroue_detenu": 196,
-                "densite_car": 1.675
+                "ecroue_detenu": 213,
+                "densite_car": 1.821
             }
         },
         {
@@ -6381,8 +6381,8 @@
                 "code_postal": 6000,
                 "latitude": 43.7114,
                 "longitude": 7.280113,
-                "ecroue_detenu": 594,
-                "densite_car": 1.673
+                "ecroue_detenu": 614,
+                "densite_car": 1.73
             }
         },
         {
@@ -6409,8 +6409,8 @@
                 "code_postal": 30000,
                 "latitude": 43.842652,
                 "longitude": 4.408504,
-                "ecroue_detenu": 814,
-                "densite_car": 2.387
+                "ecroue_detenu": 831,
+                "densite_car": 2.437
             }
         },
         {
@@ -6437,8 +6437,8 @@
                 "code_postal": 79000,
                 "latitude": 46.324181,
                 "longitude": -0.466771,
-                "ecroue_detenu": 126,
-                "densite_car": 1.909
+                "ecroue_detenu": 125,
+                "densite_car": 1.894
             }
         },
         {
@@ -6465,8 +6465,8 @@
                 "code_postal": 95520,
                 "latitude": 49.071813,
                 "longitude": 2.090928,
-                "ecroue_detenu": 1106,
-                "densite_car": 1.94
+                "ecroue_detenu": 1135,
+                "densite_car": 1.991
             }
         },
         {
@@ -6493,8 +6493,8 @@
                 "code_postal": 64000,
                 "latitude": 43.303397,
                 "longitude": -0.372779,
-                "ecroue_detenu": 299,
-                "densite_car": 1.236
+                "ecroue_detenu": 303,
+                "densite_car": 1.252
             }
         },
         {
@@ -6521,8 +6521,8 @@
                 "code_postal": 24000,
                 "latitude": 45.188639,
                 "longitude": 0.718927,
-                "ecroue_detenu": 187,
-                "densite_car": 1.889
+                "ecroue_detenu": 190,
+                "densite_car": 1.919
             }
         },
         {
@@ -6549,8 +6549,8 @@
                 "code_postal": 7000,
                 "latitude": 44.735695,
                 "longitude": 4.594759,
-                "ecroue_detenu": 76,
-                "densite_car": 1.333
+                "ecroue_detenu": 75,
+                "densite_car": 1.316
             }
         },
         {
@@ -6605,8 +6605,8 @@
                 "code_postal": 17300,
                 "latitude": 45.941731,
                 "longitude": -0.961569,
-                "ecroue_detenu": 120,
-                "densite_car": 2.308
+                "ecroue_detenu": 122,
+                "densite_car": 2.346
             }
         },
         {
@@ -6633,8 +6633,8 @@
                 "code_postal": 12510,
                 "latitude": 44.372308,
                 "longitude": 2.53361,
-                "ecroue_detenu": 217,
-                "densite_car": 2.192
+                "ecroue_detenu": 223,
+                "densite_car": 2.253
             }
         },
         {
@@ -6661,8 +6661,8 @@
                 "code_postal": 76100,
                 "latitude": 49.433764,
                 "longitude": 1.077615,
-                "ecroue_detenu": 690,
-                "densite_car": 1.196
+                "ecroue_detenu": 682,
+                "densite_car": 1.182
             }
         },
         {
@@ -6689,8 +6689,8 @@
                 "code_postal": 17100,
                 "latitude": 45.745831,
                 "longitude": -0.625233,
-                "ecroue_detenu": 147,
-                "densite_car": 1.861
+                "ecroue_detenu": 154,
+                "densite_car": 1.949
             }
         },
         {
@@ -6717,8 +6717,8 @@
                 "code_postal": 57200,
                 "latitude": 49.106177,
                 "longitude": 7.058059,
-                "ecroue_detenu": 111,
-                "densite_car": 1.563
+                "ecroue_detenu": 119,
+                "densite_car": 1.676
             }
         },
         {
@@ -6745,8 +6745,8 @@
                 "code_postal": 22000,
                 "latitude": 48.508294,
                 "longitude": -2.750471,
-                "ecroue_detenu": 190,
-                "densite_car": 2.235
+                "ecroue_detenu": 195,
+                "densite_car": 2.294
             }
         },
         {
@@ -6773,8 +6773,8 @@
                 "code_postal": 35400,
                 "latitude": 48.64763,
                 "longitude": -1.993279,
-                "ecroue_detenu": 155,
-                "densite_car": 1.89
+                "ecroue_detenu": 159,
+                "densite_car": 1.939
             }
         },
         {
@@ -6801,8 +6801,8 @@
                 "code_postal": 97410,
                 "latitude": -21.341363,
                 "longitude": 55.466067,
-                "ecroue_detenu": 183,
-                "densite_car": 1.605
+                "ecroue_detenu": 184,
+                "densite_car": 1.614
             }
         },
         {
@@ -6829,8 +6829,8 @@
                 "code_postal": 67200,
                 "latitude": 48.566701,
                 "longitude": 7.730646,
-                "ecroue_detenu": 755,
-                "densite_car": 1.748
+                "ecroue_detenu": 758,
+                "densite_car": 1.755
             }
         },
         {
@@ -6857,8 +6857,8 @@
                 "code_postal": 65000,
                 "latitude": 43.234882,
                 "longitude": 0.079422,
-                "ecroue_detenu": 159,
-                "densite_car": 2.271
+                "ecroue_detenu": 161,
+                "densite_car": 2.3
             }
         },
         {
@@ -6885,8 +6885,8 @@
                 "code_postal": 37000,
                 "latitude": 47.377102,
                 "longitude": 0.690962,
-                "ecroue_detenu": 320,
-                "densite_car": 2.238
+                "ecroue_detenu": 319,
+                "densite_car": 2.231
             }
         },
         {
@@ -6905,7 +6905,7 @@
                 "etablissement": "CP TROYES LAVAU",
                 "quartier": "MA/QMA",
                 "capacite_norme": "464",
-                "capacite_oper": "320",
+                "capacite_oper": "426",
                 "lc_disp": "DISP STRASBOURG",
                 "cd_etablissement": 101538,
                 "adresse_etab": "1 Bis Rue Hennequin",
@@ -6913,8 +6913,8 @@
                 "code_postal": 10000,
                 "latitude": 48.300033,
                 "longitude": 4.077525,
-                "ecroue_detenu": 388,
-                "densite_car": 1.212
+                "ecroue_detenu": 406,
+                "densite_car": 0.953
             }
         },
         {
@@ -6941,8 +6941,8 @@
                 "code_postal": 19000,
                 "latitude": 45.275082,
                 "longitude": 1.76922,
-                "ecroue_detenu": 91,
-                "densite_car": 1.936
+                "ecroue_detenu": 98,
+                "densite_car": 2.085
             }
         },
         {
@@ -6969,8 +6969,8 @@
                 "code_postal": 59300,
                 "latitude": 50.355756,
                 "longitude": 3.497996,
-                "ecroue_detenu": 359,
-                "densite_car": 1.693
+                "ecroue_detenu": 371,
+                "densite_car": 1.75
             }
         },
         {
@@ -6997,8 +6997,8 @@
                 "code_postal": 56000,
                 "latitude": 47.659743,
                 "longitude": -2.763323,
-                "ecroue_detenu": 96,
-                "densite_car": 1.882
+                "ecroue_detenu": 104,
+                "densite_car": 2.039
             }
         },
         {
@@ -7025,8 +7025,8 @@
                 "code_postal": 78000,
                 "latitude": 48.800474,
                 "longitude": 2.134888,
-                "ecroue_detenu": 109,
-                "densite_car": 0.807
+                "ecroue_detenu": 106,
+                "densite_car": 0.785
             }
         },
         {
@@ -7053,8 +7053,8 @@
                 "code_postal": 70000,
                 "latitude": 47.624667,
                 "longitude": 6.155432,
-                "ecroue_detenu": 84,
-                "densite_car": 1.68
+                "ecroue_detenu": 89,
+                "densite_car": 1.78
             }
         },
         {
@@ -7081,8 +7081,8 @@
                 "code_postal": 93420,
                 "latitude": 48.967173,
                 "longitude": 2.551754,
-                "ecroue_detenu": 1145,
-                "densite_car": 1.964
+                "ecroue_detenu": 1134,
+                "densite_car": 1.945
             }
         },
         {
@@ -7109,8 +7109,8 @@
                 "code_postal": 13200,
                 "latitude": 43.709055,
                 "longitude": 4.636787,
-                "ecroue_detenu": 151,
-                "densite_car": 0.944
+                "ecroue_detenu": 152,
+                "densite_car": 0.95
             }
         },
         {
@@ -7137,8 +7137,8 @@
                 "code_postal": 68190,
                 "latitude": 47.865141,
                 "longitude": 7.351567,
-                "ecroue_detenu": 189,
-                "densite_car": 0.945
+                "ecroue_detenu": 192,
+                "densite_car": 0.96
             }
         },
         {
@@ -7165,8 +7165,8 @@
                 "code_postal": 78300,
                 "latitude": 48.928667,
                 "longitude": 2.038571,
-                "ecroue_detenu": 236,
-                "densite_car": 0.983
+                "ecroue_detenu": 233,
+                "densite_car": 0.971
             }
         },
         {
@@ -7193,8 +7193,8 @@
                 "code_postal": 17410,
                 "latitude": 46.204277,
                 "longitude": -1.364002,
-                "ecroue_detenu": 394,
-                "densite_car": 0.86
+                "ecroue_detenu": 393,
+                "densite_car": 0.858
             }
         },
         {
@@ -7221,8 +7221,8 @@
                 "code_postal": 36250,
                 "latitude": 46.799523,
                 "longitude": 1.631178,
-                "ecroue_detenu": 184,
-                "densite_car": 0.773
+                "ecroue_detenu": 182,
+                "densite_car": 0.765
             }
         },
         {
@@ -7249,8 +7249,8 @@
                 "code_postal": 84130,
                 "latitude": 43.968403,
                 "longitude": 4.861486,
-                "ecroue_detenu": 118,
-                "densite_car": 0.983
+                "ecroue_detenu": 120,
+                "densite_car": 1.0
             }
         },
         {
@@ -7277,8 +7277,8 @@
                 "code_postal": 34500,
                 "latitude": 43.339642,
                 "longitude": 3.17985,
-                "ecroue_detenu": 24,
-                "densite_car": 1.2
+                "ecroue_detenu": 26,
+                "densite_car": 1.3
             }
         },
         {
@@ -7305,8 +7305,8 @@
                 "code_postal": 14123,
                 "latitude": 49.144669,
                 "longitude": -0.329804,
-                "ecroue_detenu": 778,
-                "densite_car": 1.412
+                "ecroue_detenu": 756,
+                "densite_car": 1.372
             }
         },
         {
@@ -7333,8 +7333,8 @@
                 "code_postal": 14123,
                 "latitude": 49.144669,
                 "longitude": -0.329804,
-                "ecroue_detenu": 125,
-                "densite_car": 0.893
+                "ecroue_detenu": 135,
+                "densite_car": 0.964
             }
         },
         {
@@ -7417,8 +7417,8 @@
                 "code_postal": 44300,
                 "latitude": 47.264111,
                 "longitude": -1.570606,
-                "ecroue_detenu": 58,
-                "densite_car": 0.967
+                "ecroue_detenu": 60,
+                "densite_car": 1.0
             }
         },
         {
@@ -7445,8 +7445,8 @@
                 "code_postal": 95520,
                 "latitude": 49.071813,
                 "longitude": 2.090928,
-                "ecroue_detenu": 188,
-                "densite_car": 1.044
+                "ecroue_detenu": 177,
+                "densite_car": 0.983
             }
         },
         {
@@ -7473,8 +7473,8 @@
                 "code_postal": 83210,
                 "latitude": 43.158697,
                 "longitude": 6.064818,
-                "ecroue_detenu": 176,
-                "densite_car": 0.978
+                "ecroue_detenu": 175,
+                "densite_car": 0.972
             }
         },
         {
@@ -7501,8 +7501,8 @@
                 "code_postal": 31600,
                 "latitude": 43.490487,
                 "longitude": 1.319009,
-                "ecroue_detenu": 60,
-                "densite_car": 1.0
+                "ecroue_detenu": 59,
+                "densite_car": 0.983
             }
         },
         {
@@ -7529,8 +7529,8 @@
                 "code_postal": 10000,
                 "latitude": 48.300033,
                 "longitude": 4.077525,
-                "ecroue_detenu": 16,
-                "densite_car": 1.333
+                "ecroue_detenu": 15,
+                "densite_car": 1.25
             }
         },
         {
@@ -7557,8 +7557,8 @@
                 "code_postal": 26000,
                 "latitude": 44.921512,
                 "longitude": 4.8888490000000004,
-                "ecroue_detenu": 112,
-                "densite_car": 0.933
+                "ecroue_detenu": 123,
+                "densite_car": 1.025
             }
         },
         {
@@ -7585,8 +7585,8 @@
                 "code_postal": 34750,
                 "latitude": 43.547483,
                 "longitude": 3.830312,
-                "ecroue_detenu": 146,
-                "densite_car": 0.973
+                "ecroue_detenu": 148,
+                "densite_car": 0.987
             }
         },
         {
@@ -7613,8 +7613,8 @@
                 "code_postal": 86370,
                 "latitude": 46.382893,
                 "longitude": 0.230653,
-                "ecroue_detenu": 40,
-                "densite_car": 1.053
+                "ecroue_detenu": 36,
+                "densite_car": 0.947
             }
         },
         {
@@ -7641,8 +7641,8 @@
                 "code_postal": 93420,
                 "latitude": 48.967173,
                 "longitude": 2.551754,
-                "ecroue_detenu": 143,
-                "densite_car": 1.192
+                "ecroue_detenu": 141,
+                "densite_car": 1.175
             }
         },
         {
@@ -7669,8 +7669,8 @@
                 "code_postal": 94800,
                 "latitude": 48.803437,
                 "longitude": 2.363148,
-                "ecroue_detenu": 148,
-                "densite_car": 1.762
+                "ecroue_detenu": 161,
+                "densite_car": 1.917
             }
         },
         {
@@ -7697,8 +7697,8 @@
                 "code_postal": 13290,
                 "latitude": 43.483902,
                 "longitude": 5.397307,
-                "ecroue_detenu": 47,
-                "densite_car": 0.922
+                "ecroue_detenu": 50,
+                "densite_car": 0.98
             }
         },
         {
@@ -7761,7 +7761,7 @@
     "totalFeatures": 277,
     "numberMatched": 277,
     "numberReturned": 277,
-    "timeStamp": "2026-10-03T06:49:58.233Z",
+    "timeStamp": "2026-11-02T23:19:49.409Z",
     "crs": {
         "type": "name",
         "properties": {
